@@ -1,4 +1,5 @@
 import { Gaegu, Outfit } from 'next/font/google';
+import { Analytics } from '@vercel/analytics/next';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { DoodleDefs } from '@/components/Doodle';
@@ -100,6 +101,7 @@ export default function RootLayout({ children }) {
         <Header />
         <main id="main">{children}</main>
         <Footer />
+        <Analytics />
       </body>
     </html>
   );
